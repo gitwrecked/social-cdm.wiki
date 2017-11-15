@@ -11,7 +11,7 @@ $ ./gradlew publishToMavenLocal
 3. Verify it was installed properly by checking your m2 repo for the new jar:  
 `ls ~/.m2/repository/com/gitwrecked/social/social-cdm/0.0.1.CUSTOM-SNAPSHOT`
 
-4. For downstream projects, ensure `mavenLocal()` is the first repository listed in `build.gradle`
+4. For downstream projects, ensure `mavenLocal()` is one of the repositories listed in `build.gradle`, preferably the last one.
  
 5. Include the new version in the `build.gradle` in downstream projects:  
 `compile "com.gitwrecked.social:social-cdm:0.0.1.CUSTOM-SNAPSHOT"` 
